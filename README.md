@@ -4,14 +4,18 @@
 ## Frontend Setup
 
 cd client
+
 npm install
+
 npm run dev
 
 
 ## Backend Setup
 
 cd server
+
 npm install
+
 npm run dev
 
 
