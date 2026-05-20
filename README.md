@@ -1,2 +1,21 @@
-# AI-Code-Reviewer
-Paste your code, run the analysis, and get clear recommendations with formatting, logic, and best practice insights.
+
+# AI Code Reviewer
+
+## Frontend Setup
+
+cd client
+npm install
+npm run dev
+
+
+## Backend Setup
+
+cd server
+npm install
+npm run dev
+
+
+Create a `.env` file inside `server/`:
+
+GEMINI_API_KEY=your_api_key_here
+

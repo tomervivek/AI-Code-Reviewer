@@ -1,0 +1,6 @@
+node_modules/
+.env
+
+# Optional: ignore logs and OS files
+npm-debug.log*
+.DS_Store

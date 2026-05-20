@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply min-h-screen bg-slate-950 text-slate-100 antialiased;
+}
+
+* {
+  @apply box-border;
+}
+
+::selection {
+  @apply bg-sky-500/40 text-slate-100;
+}
+
+textarea {
+  @apply resize-none bg-slate-900 border border-slate-800 text-slate-100 focus:outline-none focus:ring-2 focus:ring-sky-500 focus:border-sky-500;
+}
